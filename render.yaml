@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: geospatial-app
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
